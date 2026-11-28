@@ -1829,7 +1829,7 @@
                     "open_issues": 75,
                     "owner": "Vchitect",
                     "repo": "VBench",
-                    "stars": 1859,
+                    "stars": 1860,
                     "topics": [
                       "aigc",
                       "benchmark",
@@ -2349,7 +2349,7 @@
                     "open_issues": 103,
                     "owner": "metadriverse",
                     "repo": "metadrive",
-                    "stars": 1290,
+                    "stars": 1291,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:05.648Z"
@@ -3527,7 +3527,7 @@
                     "open_issues": 10,
                     "owner": "xiaomi-research",
                     "repo": "unidrivevla",
-                    "stars": 261,
+                    "stars": 262,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:05.648Z"
@@ -3937,7 +3937,7 @@
                     "open_issues": 28,
                     "owner": "waymo-research",
                     "repo": "waymax",
-                    "stars": 1119,
+                    "stars": 1120,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:05.648Z"
@@ -4081,11 +4081,11 @@
                     "id": 115744122,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T21:00:57Z",
+                    "last_commit": "2026-11-28T10:33:59Z",
                     "open_issues": 148,
                     "owner": "google-deepmind",
                     "repo": "dm_control",
-                    "stars": 4733,
+                    "stars": 4732,
                     "topics": [
                       "artificial-intelligence",
                       "deep-learning",
@@ -5705,7 +5705,7 @@
                     "open_issues": 61,
                     "owner": "NVlabs",
                     "repo": "alpamayo",
-                    "stars": 2078,
+                    "stars": 2079,
                     "topics": [
                       "alpamayo",
                       "autonomous-driving",
@@ -7513,7 +7513,7 @@
                     "open_issues": 103,
                     "owner": "metadriverse",
                     "repo": "metadrive",
-                    "stars": 1290,
+                    "stars": 1291,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:05.648Z"
@@ -7541,7 +7541,7 @@
                     "open_issues": 103,
                     "owner": "metadriverse",
                     "repo": "metadrive",
-                    "stars": 1290,
+                    "stars": 1291,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:49:05.648Z"
@@ -8184,7 +8184,7 @@
                     "open_issues": 781,
                     "owner": "microsoft",
                     "repo": "AirSim",
-                    "stars": 18639,
+                    "stars": 18637,
                     "topics": [
                       "ai",
                       "airsim",
@@ -8354,7 +8354,7 @@
                     "open_issues": 466,
                     "owner": "waymo-research",
                     "repo": "waymo-open-dataset",
-                    "stars": 3440,
+                    "stars": 3441,
                     "topics": [
                       "autonomous-driving",
                       "dataset"
@@ -8987,7 +8987,7 @@
                         "open_issues": 1140,
                         "owner": "haotian-liu",
                         "repo": "LLaVA",
-                        "stars": 25094,
+                        "stars": 25092,
                         "topics": [
                           "chatbot",
                           "chatgpt",
@@ -9423,7 +9423,7 @@
                         "open_issues": 7,
                         "owner": "UCF-SST-Lab",
                         "repo": "UCF-SST-CitySim1-Dataset",
-                        "stars": 433,
+                        "stars": 434,
                         "topics": [
                           "carla-driving-simulator",
                           "carla-simulator",
@@ -9913,7 +9913,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:18:39.079Z",
+    "last_updated": "2026-11-28T22:38:57.186Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome LLM/VLM/VLA/World Model for Autonomous Driving(LLM4AD) resources (continually updated)",
